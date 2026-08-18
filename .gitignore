@@ -1,0 +1,17 @@
+# Datos locales y exportaciones generadas
+Data Raw/
+Data Processed/
+
+# Entornos y cachés de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Archivos temporales de Power BI
+~$*.pbix
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
